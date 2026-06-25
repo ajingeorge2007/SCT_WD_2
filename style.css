@@ -1,0 +1,37 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: black;
+    color: white;
+    text-align: center;
+    margin-top: 100px;
+}
+
+.container {
+    width: 350px;
+    margin: auto;
+    padding: 20px;
+    border: 1px solid white;
+}
+
+#display {
+    font-size: 40px;
+    margin: 20px 0;
+}
+
+button {
+    padding: 10px 15px;
+    margin: 5px;
+    cursor: pointer;
+}
+
+#laps {
+    list-style: none;
+    padding: 0;
+    margin-top: 20px;
+}
+
+#laps li {
+    margin: 5px 0;
+    border-bottom: 1px solid gray;
+    padding: 5px;
+}
